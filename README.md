@@ -57,7 +57,7 @@
 <tr><th>School</th><th>Program</th><th>Dates</th></tr>
 <tr><td align="center"><strong>Nanyang Technological University</strong></td><td align="center">MSc candidate, Modeling &amp; Simulation</td><td align="center">Aug 2026 – present</td></tr>
 <tr><td align="center"><strong>Central China Normal University</strong></td><td align="center">Bachelor of Management, Information Management &amp; Information Systems<br><sub>Outstanding Graduate</sub></td><td align="center">Sep 2022 – Jun 2026</td></tr>
-<tr><td align="center"><strong>Wuzhou Senior High School</strong></td><td align="center">Science track (Physics, Chemistry, and Biology)<br><sub>2022 Guangxi Gaokao, science track · <a href="https://www.dxsbb.com/news/117867.html">approx. top 2.7% among candidates listed with scores of 180 or above</a></sub></td><td align="center">Sep 2019 – Jun 2022</td></tr>
+<tr><td align="center"><strong>Wuzhou Senior High School</strong></td><td align="center">Science track (Physics, Chemistry, and Biology)<br><sub>Top 2% in the 2022 Guangxi Gaokao.</sub></td><td align="center">Sep 2019 – Jun 2022</td></tr>
 </table>
 
 </div>
