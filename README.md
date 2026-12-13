@@ -4,8 +4,8 @@
 
 <table align="center">
 <tr>
-<td valign="middle"><img src="./assets/portrait.jpg" width="270" height="360" alt="Portrait of Li Xiang"></td>
-<td valign="middle" align="left" width="420"><h1>李想</h1><p><strong>LI XIANG</strong></p>
+<td valign="middle" width="40%"><img src="./assets/portrait.jpg" width="270" height="360" alt="Portrait of Li Xiang"></td>
+<td valign="middle" align="left" width="60%"><h1>李想</h1><p><strong>LI XIANG</strong></p>
 <p>Modeling &amp; Simulation · NTU</p>
 <p><code>Graph Neural Networks</code> <code>Social Network Analysis</code><br><code>Search, Ads &amp; Recommendation</code></p>
 <p><sub>🏐 Setter on the court</sub></p>
