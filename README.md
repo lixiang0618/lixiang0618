@@ -1,6 +1,6 @@
 <p align="center"><a href="https://lxiang.cc/"><img src="./assets/xiangology.svg" width="260" alt="Xiangology"></a></p>
 
-<table>
+<table align="center">
 <tr>
 <td valign="middle"><img src="./assets/portrait.jpg" width="210" height="280" alt="Portrait of Li Xiang"></td>
 <td valign="middle"><h1>李想</h1><p><strong>LI XIANG</strong></p>
@@ -41,9 +41,9 @@
 
 <table>
 <tr><th>School</th><th>Program</th><th>Dates</th></tr>
-<tr><td><strong>Nanyang Technological University</strong><br><sub>Singapore</sub></td><td>MSc candidate, Modeling &amp; Simulation</td><td>Aug 2026 – present</td></tr>
-<tr><td><strong>Central China Normal University</strong><br><sub>Wuhan, China</sub></td><td>Bachelor of Management, Information Management &amp; Information Systems</td><td>Sep 2022 – Jun 2026</td></tr>
-<tr><td><strong>Wuzhou Senior High School</strong><br><sub>Wuzhou, China</sub></td><td></td><td>Sep 2019 – Jun 2022</td></tr>
+<tr><td><strong>Nanyang Technological University</strong></td><td>MSc candidate, Modeling &amp; Simulation</td><td>Aug 2026 – present</td></tr>
+<tr><td><strong>Central China Normal University</strong></td><td>Bachelor of Management, Information Management &amp; Information Systems</td><td>Sep 2022 – Jun 2026</td></tr>
+<tr><td><strong>Wuzhou Senior High School</strong></td><td></td><td>Sep 2019 – Jun 2022</td></tr>
 </table>
 
 ## Research Experience
