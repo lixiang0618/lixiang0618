@@ -56,17 +56,19 @@
 <table align="center">
 <tr><th>School</th><th>Program</th><th>Dates</th></tr>
 <tr><td align="center"><strong>Nanyang Technological University</strong></td><td align="center">MSc candidate, Modeling &amp; Simulation</td><td align="center">Aug 2026 – present</td></tr>
-<tr><td align="center"><strong>Central China Normal University</strong></td><td align="center">Bachelor of Management, Information Management &amp; Information Systems</td><td align="center">Sep 2022 – Jun 2026</td></tr>
-<tr><td align="center"><strong>Wuzhou Senior High School</strong></td><td align="center"></td><td align="center">Sep 2019 – Jun 2022</td></tr>
+<tr><td align="center"><strong>Central China Normal University</strong></td><td align="center">Bachelor of Management, Information Management &amp; Information Systems<br><sub>Outstanding Graduate</sub></td><td align="center">Sep 2022 – Jun 2026</td></tr>
+<tr><td align="center"><strong>Wuzhou Senior High School</strong></td><td align="center">Science track (Physics, Chemistry, and Biology)<br><sub>2022 Guangxi Gaokao, science track · <a href="https://www.dxsbb.com/news/117867.html">approx. top 2.7% among candidates listed with scores of 180 or above</a></sub></td><td align="center">Sep 2019 – Jun 2022</td></tr>
 </table>
 
 </div>
 
-<h2 align="center">Research Experience</h2>
+<h2>Research Experience</h2>
 
-<p align="center"><strong>Healthcare fraud detection</strong><br>Built a coupled healthcare network and explored cost-sensitive learning for fraud detection. <a href="https://lxiang.cc/lab/projects/cchan/">Explore the fraud playground ↗</a></p>
-<p align="center"><strong>University library networks</strong><br>Collected data on 50 Hubei university libraries, built adjacency matrices, and analyzed interlibrary interactions. <a href="https://lxiang.cc/lab/projects/sna/">Explore the library network ↗</a></p>
-<p align="center"><strong>Warehouse operations research</strong><br>Modeled coordinated horizontal and vertical travel to study dual-command cycles and rack dimensions. <a href="https://lxiang.cc/lab/projects/or/">Run the warehouse simulation ↗</a></p>
+<ul>
+<li><strong>Healthcare fraud detection</strong><br>Built a coupled healthcare network and explored cost-sensitive learning for fraud detection. <a href="https://lxiang.cc/lab/projects/cchan/">Explore the fraud playground ↗</a></li>
+<li><strong>University library networks</strong><br>Collected data on 50 Hubei university libraries, built adjacency matrices, and analyzed interlibrary interactions. <a href="https://lxiang.cc/lab/projects/sna/">Explore the library network ↗</a></li>
+<li><strong>Warehouse operations research</strong><br>Modeled coordinated horizontal and vertical travel to study dual-command cycles and rack dimensions. <a href="https://lxiang.cc/lab/projects/or/">Run the warehouse simulation ↗</a></li>
+</ul>
 
 <h2 align="center">Off the clock</h2>
 
