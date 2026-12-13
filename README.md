@@ -70,7 +70,7 @@
 <li><strong>Warehouse operations research</strong><br>Modeled coordinated horizontal and vertical travel to study dual-command cycles and rack dimensions. <a href="https://lxiang.cc/lab/projects/or/">Run the warehouse simulation ↗</a></li>
 </ul>
 
-<h2 align="center">Off the clock</h2>
+<h2 align="center">Catch me on court 🏐</h2>
 
 <div align="center">
 
